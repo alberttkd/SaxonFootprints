@@ -1,0 +1,9 @@
+data/manifests/*.json -text
+docs/EXPERIMENT_PROTOCOL.md -text
+*.tif binary
+*.gpkg binary
+*.png binary
+reports/atlas/*.svg -text
+reports/metrics/*.json -text
+*.pdf binary
+*.otf binary

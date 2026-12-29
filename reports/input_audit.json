@@ -1,0 +1,52 @@
+{
+  "checked_patches": 110,
+  "archives": 11,
+  "checks": {
+    "E1_internal": {
+      "shared_m2": 0.0,
+      "shared_ids": 65,
+      "min_m": 0.0
+    },
+    "E1_validation": {
+      "shared_m2": 0.0,
+      "shared_ids": 0,
+      "min_m": 259.20000000001164
+    },
+    "E1_external": {
+      "shared_m2": 0.0,
+      "shared_ids": 0,
+      "min_m": 30131.690055488463
+    },
+    "E2_internal": {
+      "shared_m2": 0.0,
+      "shared_ids": 0,
+      "min_m": 259.20000000001164
+    },
+    "E2_validation": {
+      "shared_m2": 0.0,
+      "shared_ids": 0,
+      "min_m": 259.20000000001164
+    },
+    "E2_external": {
+      "shared_m2": 0.0,
+      "shared_ids": 0,
+      "min_m": 30131.690055488463
+    },
+    "internal_validation": {
+      "shared_m2": 0.0,
+      "shared_ids": 0,
+      "min_m": 394.1329724856834
+    },
+    "internal_external": {
+      "shared_m2": 0.0,
+      "shared_ids": 0,
+      "min_m": 30430.762540561194
+    },
+    "validation_external": {
+      "shared_m2": 0.0,
+      "shared_ids": 0,
+      "min_m": 32126.878864901017
+    }
+  },
+  "block_assertions": true
+}

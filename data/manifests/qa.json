@@ -1,0 +1,202 @@
+[
+  {
+    "tile": "dop20rgb_33382_5642_2_sn_tiff",
+    "block": 0,
+    "bounds": [
+      382000.0,
+      5642000.0,
+      384000.0,
+      5644000.0
+    ],
+    "dates": [
+      "2024-04-06"
+    ],
+    "crs": "EPSG:25833",
+    "references": 3058,
+    "repairs": 0,
+    "valid": 100000000,
+    "foreground": 12092850,
+    "seconds": 1.952999999979511,
+    "source": "d967843f85c7f69b0a4203bfbb18fb73ee3761c56845d9f462c7a9a0d5035454"
+  },
+  {
+    "tile": "dop20rgb_33382_5644_2_sn_tiff",
+    "block": 1,
+    "bounds": [
+      382000.0,
+      5644000.0,
+      384000.0,
+      5646000.0
+    ],
+    "dates": [
+      "2024-04-06"
+    ],
+    "crs": "EPSG:25833",
+    "references": 424,
+    "repairs": 0,
+    "valid": 100000000,
+    "foreground": 1628477,
+    "seconds": 3.2339999999385327,
+    "source": "3ef230223cf58f3b0d5bf1ac3551ff63b81a0d2dd080e270c493b08161df8553"
+  },
+  {
+    "tile": "dop20rgb_33384_5642_2_sn_tiff",
+    "block": 2,
+    "bounds": [
+      384000.0,
+      5642000.0,
+      386000.0,
+      5644000.0
+    ],
+    "dates": [
+      "2024-04-06"
+    ],
+    "crs": "EPSG:25833",
+    "references": 1356,
+    "repairs": 0,
+    "valid": 100000000,
+    "foreground": 4011171,
+    "seconds": 3.280999999959022,
+    "source": "91939721d892b67a0374d11e7afd9179b0beb927f922acd8f9e3749ef7b132c9"
+  },
+  {
+    "tile": "dop20rgb_33384_5644_2_sn_tiff",
+    "block": 3,
+    "bounds": [
+      384000.0,
+      5644000.0,
+      386000.0,
+      5646000.0
+    ],
+    "dates": [
+      "2024-04-06"
+    ],
+    "crs": "EPSG:25833",
+    "references": 1325,
+    "repairs": 0,
+    "valid": 100000000,
+    "foreground": 2758309,
+    "seconds": 3.327999999979511,
+    "source": "004cff6131fa3f407f19e5a3087e3cf5ace0a269d52dfc47baba9269c714bddd"
+  },
+  {
+    "tile": "dop20rgb_33352_5630_2_sn_tiff",
+    "block": 4,
+    "bounds": [
+      352000.0,
+      5630000.0,
+      354000.0,
+      5632000.0
+    ],
+    "dates": [
+      "2025-04-20"
+    ],
+    "crs": "EPSG:25833",
+    "references": 1981,
+    "repairs": 0,
+    "valid": 100000000,
+    "foreground": 17784359,
+    "seconds": 3.4369999999180436,
+    "source": "66ec5badc291dc68db7995bdea97e798de7a36e095ea112d6d93963c95453587"
+  },
+  {
+    "tile": "dop20rgb_33352_5632_2_sn_tiff",
+    "block": 5,
+    "bounds": [
+      352000.0,
+      5632000.0,
+      354000.0,
+      5634000.0
+    ],
+    "dates": [
+      "2025-04-20"
+    ],
+    "crs": "EPSG:25833",
+    "references": 2906,
+    "repairs": 0,
+    "valid": 100000000,
+    "foreground": 19291319,
+    "seconds": 4.125,
+    "source": "3a851a4978e1e1aeb03c7c3accde7cb121a581b069aef31e3c733864c1428d37"
+  },
+  {
+    "tile": "dop20rgb_33354_5630_2_sn_tiff",
+    "block": 6,
+    "bounds": [
+      354000.0,
+      5630000.0,
+      356000.0,
+      5632000.0
+    ],
+    "dates": [
+      "2025-04-20"
+    ],
+    "crs": "EPSG:25833",
+    "references": 3136,
+    "repairs": 0,
+    "valid": 100000000,
+    "foreground": 10426586,
+    "seconds": 4.593999999924563,
+    "source": "6232ba8e9063b6c84c52a29ad320b4d38ce32a1d16a6cc8a8353c31e05b42c2f"
+  },
+  {
+    "tile": "dop20rgb_33354_5632_2_sn_tiff",
+    "block": 7,
+    "bounds": [
+      354000.0,
+      5632000.0,
+      356000.0,
+      5634000.0
+    ],
+    "dates": [
+      "2025-04-20"
+    ],
+    "crs": "EPSG:25833",
+    "references": 3785,
+    "repairs": 0,
+    "valid": 100000000,
+    "foreground": 17616858,
+    "seconds": 4.390999999945052,
+    "source": "579f18c2c8a4c2d24211c2387bba8a4f1e52374ddaf4e84de1bbfe08bd6c7b1d"
+  },
+  {
+    "tile": "dop20rgb_33424_5646_2_sn_tiff",
+    "block": 8,
+    "bounds": [
+      424000.0,
+      5646000.0,
+      426000.0,
+      5648000.0
+    ],
+    "dates": [
+      "2024-03-19"
+    ],
+    "crs": "EPSG:25833",
+    "references": 3433,
+    "repairs": 0,
+    "valid": 100000000,
+    "foreground": 11787390,
+    "seconds": 4.108999999938533,
+    "source": "fe75e534af1c17eb199f69b13e3fd96f77caade44abdc713e912b643f7089eec"
+  },
+  {
+    "tile": "dop20rgb_33388_5610_2_sn_tiff",
+    "block": 9,
+    "bounds": [
+      388000.0,
+      5610000.0,
+      390000.0,
+      5612000.0
+    ],
+    "dates": [
+      "2024-04-07"
+    ],
+    "crs": "EPSG:25833",
+    "references": 167,
+    "repairs": 0,
+    "valid": 100000000,
+    "foreground": 351341,
+    "seconds": 4.0,
+    "source": "698007e0e182695d39ebaace3af90029a3c3c11062ebc94f5c80b177c01be1f6"
+  }
+]

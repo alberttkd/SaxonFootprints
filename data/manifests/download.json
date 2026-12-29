@@ -1,0 +1,230 @@
+{
+  "hu_sn_shape": {
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/AcAqRn4k9Sz8ZZx/hu_sn_shape.zip",
+    "site": "Saxony",
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0",
+    "path": "data/raw/hu_sn_shape.zip",
+    "retrieved": "2026-12-28T21:12:06.468451+00:00",
+    "sha256": "fd6c05e75760b71a0cd7ff9aec97b08fd1edc3a3ffae52a36674d002efc3b6d0",
+    "bytes": 229089904,
+    "members": [
+      "hu_sn_gebaeude_20261022.cpg",
+      "hu_sn_gebaeude_20261022.dbf",
+      "hu_sn_gebaeude_20261022.prj",
+      "hu_sn_gebaeude_20261022.qix",
+      "hu_sn_gebaeude_20261022.shp",
+      "hu_sn_gebaeude_20261022.shx"
+    ]
+  },
+  "dop20rgb_33382_5642_2_sn_tiff": {
+    "site": "Stadt Freiberg",
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33382_5642_2_sn_tiff.zip",
+    "bbox_m": [
+      382000,
+      5642000,
+      384000,
+      5644000
+    ],
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0",
+    "path": "data/raw/dop20rgb_33382_5642_2_sn_tiff.zip",
+    "retrieved": "2026-12-28T21:16:32.501458+00:00",
+    "sha256": "d967843f85c7f69b0a4203bfbb18fb73ee3761c56845d9f462c7a9a0d5035454",
+    "bytes": 242083412,
+    "members": [
+      "dop20rgb_33382_5642_2_sn.tif",
+      "dop20rgb_33382_5642_2_sn.tfw",
+      "dop20rgb_33382_5642_2_sn_akt.csv"
+    ]
+  },
+  "dop20rgb_33382_5644_2_sn_tiff": {
+    "site": "Stadt Freiberg",
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33382_5644_2_sn_tiff.zip",
+    "bbox_m": [
+      382000,
+      5644000,
+      384000,
+      5646000
+    ],
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0",
+    "path": "data/raw/dop20rgb_33382_5644_2_sn_tiff.zip",
+    "retrieved": "2026-12-28T21:17:01.386459+00:00",
+    "sha256": "3ef230223cf58f3b0d5bf1ac3551ff63b81a0d2dd080e270c493b08161df8553",
+    "bytes": 227252928,
+    "members": [
+      "dop20rgb_33382_5644_2_sn.tif",
+      "dop20rgb_33382_5644_2_sn.tfw",
+      "dop20rgb_33382_5644_2_sn_akt.csv"
+    ]
+  },
+  "dop20rgb_33384_5642_2_sn_tiff": {
+    "site": "Stadt Freiberg",
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33384_5642_2_sn_tiff.zip",
+    "bbox_m": [
+      384000,
+      5642000,
+      386000,
+      5644000
+    ],
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0",
+    "path": "data/raw/dop20rgb_33384_5642_2_sn_tiff.zip",
+    "retrieved": "2026-12-28T21:17:27.906012+00:00",
+    "sha256": "91939721d892b67a0374d11e7afd9179b0beb927f922acd8f9e3749ef7b132c9",
+    "bytes": 232908416,
+    "members": [
+      "dop20rgb_33384_5642_2_sn.tif",
+      "dop20rgb_33384_5642_2_sn.tfw",
+      "dop20rgb_33384_5642_2_sn_akt.csv"
+    ]
+  },
+  "dop20rgb_33384_5644_2_sn_tiff": {
+    "site": "Stadt Freiberg",
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33384_5644_2_sn_tiff.zip",
+    "bbox_m": [
+      384000,
+      5644000,
+      386000,
+      5646000
+    ],
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0",
+    "path": "data/raw/dop20rgb_33384_5644_2_sn_tiff.zip",
+    "retrieved": "2026-12-28T21:17:48.672666+00:00",
+    "sha256": "004cff6131fa3f407f19e5a3087e3cf5ace0a269d52dfc47baba9269c714bddd",
+    "bytes": 231202338,
+    "members": [
+      "dop20rgb_33384_5644_2_sn.tif",
+      "dop20rgb_33384_5644_2_sn.tfw",
+      "dop20rgb_33384_5644_2_sn_akt.csv"
+    ]
+  },
+  "dop20rgb_33352_5630_2_sn_tiff": {
+    "site": "Stadt Chemnitz",
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33352_5630_2_sn_tiff.zip",
+    "bbox_m": [
+      352000,
+      5630000,
+      354000,
+      5632000
+    ],
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0",
+    "path": "data/raw/dop20rgb_33352_5630_2_sn_tiff.zip",
+    "retrieved": "2026-12-28T21:18:26.398237+00:00",
+    "sha256": "66ec5badc291dc68db7995bdea97e798de7a36e095ea112d6d93963c95453587",
+    "bytes": 246427191,
+    "members": [
+      "dop20rgb_33352_5630_2_sn.tif",
+      "dop20rgb_33352_5630_2_sn.tfw",
+      "dop20rgb_33352_5630_2_sn_akt.csv"
+    ]
+  },
+  "dop20rgb_33352_5632_2_sn_tiff": {
+    "site": "Stadt Chemnitz",
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33352_5632_2_sn_tiff.zip",
+    "bbox_m": [
+      352000,
+      5632000,
+      354000,
+      5634000
+    ],
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0",
+    "path": "data/raw/dop20rgb_33352_5632_2_sn_tiff.zip",
+    "retrieved": "2026-12-28T21:19:06.896543+00:00",
+    "sha256": "3a851a4978e1e1aeb03c7c3accde7cb121a581b069aef31e3c733864c1428d37",
+    "bytes": 253594268,
+    "members": [
+      "dop20rgb_33352_5632_2_sn.tif",
+      "dop20rgb_33352_5632_2_sn.tfw",
+      "dop20rgb_33352_5632_2_sn_akt.csv"
+    ]
+  },
+  "dop20rgb_33354_5630_2_sn_tiff": {
+    "site": "Stadt Chemnitz",
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33354_5630_2_sn_tiff.zip",
+    "bbox_m": [
+      354000,
+      5630000,
+      356000,
+      5632000
+    ],
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0",
+    "path": "data/raw/dop20rgb_33354_5630_2_sn_tiff.zip",
+    "retrieved": "2026-12-28T21:19:45.606777+00:00",
+    "sha256": "6232ba8e9063b6c84c52a29ad320b4d38ce32a1d16a6cc8a8353c31e05b42c2f",
+    "bytes": 253905371,
+    "members": [
+      "dop20rgb_33354_5630_2_sn.tif",
+      "dop20rgb_33354_5630_2_sn.tfw",
+      "dop20rgb_33354_5630_2_sn_akt.csv"
+    ]
+  },
+  "dop20rgb_33354_5632_2_sn_tiff": {
+    "site": "Stadt Chemnitz",
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33354_5632_2_sn_tiff.zip",
+    "bbox_m": [
+      354000,
+      5632000,
+      356000,
+      5634000
+    ],
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0",
+    "path": "data/raw/dop20rgb_33354_5632_2_sn_tiff.zip",
+    "retrieved": "2026-12-28T21:20:22.260049+00:00",
+    "sha256": "579f18c2c8a4c2d24211c2387bba8a4f1e52374ddaf4e84de1bbfe08bd6c7b1d",
+    "bytes": 254552285,
+    "members": [
+      "dop20rgb_33354_5632_2_sn.tif",
+      "dop20rgb_33354_5632_2_sn.tfw",
+      "dop20rgb_33354_5632_2_sn_akt.csv"
+    ]
+  },
+  "dop20rgb_33424_5646_2_sn_tiff": {
+    "site": "Stadt Pirna",
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33424_5646_2_sn_tiff.zip",
+    "bbox_m": [
+      424000,
+      5646000,
+      426000,
+      5648000
+    ],
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0",
+    "path": "data/raw/dop20rgb_33424_5646_2_sn_tiff.zip",
+    "retrieved": "2026-12-28T21:21:02.109811+00:00",
+    "sha256": "fe75e534af1c17eb199f69b13e3fd96f77caade44abdc713e912b643f7089eec",
+    "bytes": 255932206,
+    "members": [
+      "dop20rgb_33424_5646_2_sn.tif",
+      "dop20rgb_33424_5646_2_sn.tfw",
+      "dop20rgb_33424_5646_2_sn_akt.csv"
+    ]
+  },
+  "dop20rgb_33388_5610_2_sn_tiff": {
+    "site": "Kurort Seiffen/Erzgeb.",
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33388_5610_2_sn_tiff.zip",
+    "bbox_m": [
+      388000,
+      5610000,
+      390000,
+      5612000
+    ],
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0",
+    "path": "data/raw/dop20rgb_33388_5610_2_sn_tiff.zip",
+    "retrieved": "2026-12-28T21:21:39.487922+00:00",
+    "sha256": "698007e0e182695d39ebaace3af90029a3c3c11062ebc94f5c80b177c01be1f6",
+    "bytes": 230964341,
+    "members": [
+      "dop20rgb_33388_5610_2_sn.tif",
+      "dop20rgb_33388_5610_2_sn.tfw",
+      "dop20rgb_33388_5610_2_sn_akt.csv"
+    ]
+  }
+}

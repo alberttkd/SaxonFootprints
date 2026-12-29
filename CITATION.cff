@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software and acknowledge GeoSN for the input data."
+title: "SaxonFootprints — Building Footprint Extraction from Open Aerial Imagery using PyTorch and Spatial Validation"
+authors:
+  - family-names: Herrera
+    given-names: Albert
+repository-code: "https://github.com/alberttkd/SaxonFootprints"
+url: "https://github.com/alberttkd/SaxonFootprints/releases/tag/v0.1.0"
+version: 0.1.0
+type: software

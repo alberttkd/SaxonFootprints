@@ -1,0 +1,17 @@
+/.venv/
+/.cache/
+/runs/
+/data/raw/
+/data/processed/
+/release/
+__pycache__/
+*.egg-info/
+.env*
+*.pt
+*.pth
+.pytest_cache/
+/.cpu/
+/build/
+/dist/
+/.ruff_cache/
+*.tmp

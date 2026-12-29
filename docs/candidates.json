@@ -1,0 +1,124 @@
+{
+  "retrieved_utc": "2026-12-28T20:58:50.485634+00:00",
+  "sources": {
+    "batch": {
+      "url": "https://www.geodaten.sachsen.de/batch-download-4719.html",
+      "sha256": "ffbd62dba5d3ea910306f38672346b4d9a7b202a4cae3f69503b62c7b277bd45"
+    },
+    "hu": {
+      "url": "https://www.geodaten.sachsen.de/downloadbereich-hausumringe-4174.html",
+      "sha256": "b33e4cad314a477babaab68ef47b6b79bea0b22a87e2ada130e371022a6fc213"
+    },
+    "dop": {
+      "url": "https://www.geodaten.sachsen.de/downloadbereich-dop-4826.html",
+      "sha256": "08e3ea27f6d456deb2da517f19d0f9276c2767c62a3c4bfd762f03011f06783c"
+    },
+    "terms": {
+      "url": "https://www.geodaten.sachsen.de/rechtsgrundlagen-und-nutzungsbedingungen-4509.html",
+      "sha256": "662fb150354d0f8885a98b7fa4bf516558f109248bf0215bcb9313c86b9fe34e"
+    }
+  },
+  "candidates": [
+    {
+      "site": "Stadt Freiberg",
+      "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33382_5642_2_sn_tiff.zip",
+      "bbox_m": [
+        382000,
+        5642000,
+        384000,
+        5644000
+      ]
+    },
+    {
+      "site": "Stadt Freiberg",
+      "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33382_5644_2_sn_tiff.zip",
+      "bbox_m": [
+        382000,
+        5644000,
+        384000,
+        5646000
+      ]
+    },
+    {
+      "site": "Stadt Freiberg",
+      "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33384_5642_2_sn_tiff.zip",
+      "bbox_m": [
+        384000,
+        5642000,
+        386000,
+        5644000
+      ]
+    },
+    {
+      "site": "Stadt Freiberg",
+      "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33384_5644_2_sn_tiff.zip",
+      "bbox_m": [
+        384000,
+        5644000,
+        386000,
+        5646000
+      ]
+    },
+    {
+      "site": "Stadt Chemnitz",
+      "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33352_5630_2_sn_tiff.zip",
+      "bbox_m": [
+        352000,
+        5630000,
+        354000,
+        5632000
+      ]
+    },
+    {
+      "site": "Stadt Chemnitz",
+      "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33352_5632_2_sn_tiff.zip",
+      "bbox_m": [
+        352000,
+        5632000,
+        354000,
+        5634000
+      ]
+    },
+    {
+      "site": "Stadt Chemnitz",
+      "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33354_5630_2_sn_tiff.zip",
+      "bbox_m": [
+        354000,
+        5630000,
+        356000,
+        5632000
+      ]
+    },
+    {
+      "site": "Stadt Chemnitz",
+      "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33354_5632_2_sn_tiff.zip",
+      "bbox_m": [
+        354000,
+        5632000,
+        356000,
+        5634000
+      ]
+    },
+    {
+      "site": "Stadt Pirna",
+      "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33424_5646_2_sn_tiff.zip",
+      "bbox_m": [
+        424000,
+        5646000,
+        426000,
+        5648000
+      ]
+    },
+    {
+      "site": "Kurort Seiffen/Erzgeb.",
+      "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/QQFLq6nkoSnqB5g/dop20rgb_33388_5610_2_sn_tiff.zip",
+      "bbox_m": [
+        388000,
+        5610000,
+        390000,
+        5612000
+      ]
+    }
+  ],
+  "footprints": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/AcAqRn4k9Sz8ZZx/hu_sn_shape.zip"
+}

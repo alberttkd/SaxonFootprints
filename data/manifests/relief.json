@@ -1,0 +1,66 @@
+{
+  "dgm1_33424_5646_2_sn_tiff.zip": {
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/JCcXyifaNdLDnxZ/dgm1_33424_5646_2_sn_tiff.zip",
+    "sha256": "209ccd4a119876f6d8160506cf74a5fb562f81e9370f3a3d7397ba444f91f288",
+    "retrieved": "2026-12-29T12:15:33.055068+00:00",
+    "product": "DGM1_TIFF_2km",
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0"
+  },
+  "lod2_33424_5646_2_sn_citygml.zip": {
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/AyJqXpJAZJXomCb/lod2_33424_5646_2_sn_citygml.zip",
+    "sha256": "60971d6d3906ab137deb6d3d0ed67624ea270fe63d52ff63c2bbd684d7fe3b93",
+    "retrieved": "2026-12-29T12:15:35.091658+00:00",
+    "product": "LoD2_CityGML",
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0"
+  },
+  "dom1_33424_5646_2_sn_tiff.zip": {
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/S6wwnFwX7882sZm/dom1_33424_5646_2_sn_tiff.zip",
+    "sha256": "9ef5f8f7cebe0fef7fd16b71068a9a333d2b9f5bc614ca19d6952a02f5f41369",
+    "retrieved": "2026-12-29T12:15:37.264015+00:00",
+    "product": "DOM1_TIFF_2km",
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0"
+  },
+  "dgm1_33388_5610_2_sn_tiff.zip": {
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/JCcXyifaNdLDnxZ/dgm1_33388_5610_2_sn_tiff.zip",
+    "sha256": "406ed9d40fe037bdfbc87610cb7db924833412f1116b7707fcff4d55359e02b1",
+    "retrieved": "2026-12-29T12:15:39.481789+00:00",
+    "product": "DGM1_TIFF_2km",
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0"
+  },
+  "lod2_33388_5610_2_sn_citygml.zip": {
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/AyJqXpJAZJXomCb/lod2_33388_5610_2_sn_citygml.zip",
+    "sha256": "a573220675f89678670e19d627c5e6ab478cce6c8184c8c9eb949413c2314f35",
+    "retrieved": "2026-12-29T12:15:39.819540+00:00",
+    "product": "LoD2_CityGML",
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0"
+  },
+  "dom1_33388_5610_2_sn_tiff.zip": {
+    "url": "https://geocloud.landesvermessung.sachsen.de/public.php/dav/files/S6wwnFwX7882sZm/dom1_33388_5610_2_sn_tiff.zip",
+    "sha256": "78c7c26ca75d12fe6884f203cee846bf87a2184aa9889f711125d95617575bd0",
+    "retrieved": "2026-12-29T12:15:41.969512+00:00",
+    "product": "DOM1_TIFF_2km",
+    "provider": "GeoSN",
+    "license": "dl-de/by-2-0"
+  },
+  "ne_10m_admin_1_states_provinces.zip": {
+    "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_1_states_provinces.zip",
+    "sha256": "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05",
+    "retrieved": "2026-12-29T12:19:07.974995+00:00",
+    "product": "admin_1_states_provinces",
+    "provider": "Natural Earth",
+    "license": "public domain"
+  },
+  "ne_10m_rivers_lake_centerlines.zip": {
+    "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_rivers_lake_centerlines.zip",
+    "sha256": "ded71b01870855ccfe19b51f2ec14c9bb48fae23c0e9f3c11974d426433b5c38",
+    "retrieved": "2026-12-29T12:19:09.966904+00:00",
+    "product": "rivers_lake_centerlines",
+    "provider": "Natural Earth",
+    "license": "public domain"
+  }
+}

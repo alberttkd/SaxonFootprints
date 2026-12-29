@@ -1,0 +1,9 @@
+train:
+  epochs: 40
+predict:
+  device: cuda
+extract:
+  device: cpu
+  threshold: 0.5
+  area: 0
+  tolerance: 0

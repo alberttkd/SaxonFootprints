@@ -1,0 +1,13 @@
+[general]
+name=SaxonFootprints
+qgisMinimumVersion=4.2
+qgisMaximumVersion=4.99
+version=0.1.0
+author=Albert Herrera
+repository=https://github.com/alberttkd/SaxonFootprints
+tracker=https://github.com/alberttkd/SaxonFootprints/issues
+description=Extract and evaluate building polygons with an external PyTorch environment.
+about=Processing algorithms for RGB orthophotos at 20 cm in ETRS89 / UTM 33N.
+category=Raster
+hasProcessingProvider=yes
+experimental=True

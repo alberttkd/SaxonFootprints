@@ -1,0 +1,18 @@
+{
+  "config": {
+    "run": "E2_44",
+    "epochs": 40,
+    "seed": 44,
+    "split": "71638b2ad8e909c03fb32ada7472a540f1d3f0078f076e41a973f11991fbb168",
+    "source": "2cba11545d29b0cd3556313a42349384c179716f2fa6f085871639d250430fbe",
+    "architecture": "UNet-R18",
+    "normalization": "x/127.5-1",
+    "torch": "2.8.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "lr": 0.0003,
+    "batch": 2
+  },
+  "best": 0.6063653791459419,
+  "epoch": 19,
+  "sha256": "9867e96050cc15916e94b9f07372c5f63499aa5b581a373215111509cf07c001"
+}

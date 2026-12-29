@@ -1,0 +1,93 @@
+[
+  {
+    "authors": "Ronneberger, Fischer & Brox",
+    "year": "2015",
+    "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "url": "https://arxiv.org/abs/1505.04597",
+    "location": "p. 1 and Fig. 1",
+    "note": "The contracting and expanding paths motivate the encoder and decoder. This project changes the encoder and padding."
+  },
+  {
+    "authors": "He, Zhang, Ren & Sun",
+    "year": "2015",
+    "title": "Deep Residual Learning for Image Recognition",
+    "url": "https://arxiv.org/abs/1512.03385",
+    "location": "p. 1 and Table 1",
+    "note": "Residual connections motivate the 18-layer encoder. Classification results cannot establish local segmentation accuracy."
+  },
+  {
+    "authors": "Milletari, Navab & Ahmadi",
+    "year": "2016",
+    "title": "V-Net: Fully Convolutional Neural Networks for Volumetric Medical Image Segmentation",
+    "url": "https://arxiv.org/abs/1606.04797",
+    "location": "pp. 1, 6–7",
+    "note": "Dice-based training addresses imbalance. The current two-dimensional hybrid loss uses a different denominator."
+  },
+  {
+    "authors": "Loshchilov & Hutter",
+    "year": "2019",
+    "title": "Decoupled Weight Decay Regularization",
+    "url": "https://arxiv.org/abs/1711.05101",
+    "location": "p. 1 and Algorithm 2",
+    "note": "The authors decouple weight decay from adaptive optimization, the basis for using AdamW."
+  },
+  {
+    "authors": "Maggiori, Tarabalka, Charpiat & Alliez",
+    "year": "2017",
+    "title": "Can Semantic Labeling Methods Generalize to Any City? The Inria Aerial Image Labeling Benchmark",
+    "url": "https://doi.org/10.1109/IGARSS.2017.8127684",
+    "location": "HAL PDF pp. 3–4",
+    "note": "The benchmark splits cities and reports building IoU. Two Saxon transfer sites offer a narrower comparison.",
+    "read": "https://perso.lisn.upsaclay.fr/gcharpia/AerialImageLabelingDataset.pdf"
+  },
+  {
+    "authors": "Roberts et al.",
+    "year": "2017",
+    "title": "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+    "url": "https://doi.org/10.1111/ecog.02881",
+    "location": "p. 913",
+    "note": "Structured data can make random validation optimistic. Geographic separation changes the target prediction problem.",
+    "read": "https://uni-freiburg.de/enr-biometry/wp-content/uploads/sites/386/Roberts_et_al-2017-Ecography.pdf"
+  },
+  {
+    "authors": "Valavi, Elith, Lahoz-Monfort & Guillera-Arroita",
+    "year": "2019",
+    "title": "blockCV: An R package for generating spatially or environmentally separated folds for k-fold cross-validation of species distribution models",
+    "url": "https://doi.org/10.1111/2041-210X.13107",
+    "location": "publisher summary, item 3 only",
+    "note": "Spatial blocking can be informed by covariate autocorrelation. Our buffer is a design constraint without an estimated decorrelation range."
+  },
+  {
+    "authors": "Wang, Meng, Li, Yang, Yu & Xia",
+    "year": "2022",
+    "title": "Learning to Extract Building Footprints from Off-Nadir Aerial Images",
+    "url": "https://arxiv.org/abs/2204.13637",
+    "location": "p. 1",
+    "note": "Off-nadir roof displacement motivates caution about roof and ground alignment. Its magnitude in these orthophotos is unknown."
+  },
+  {
+    "authors": "Zorzi, Bittner & Fraundorfer",
+    "year": "2020",
+    "title": "Map-Repair: Deep Cadastre Maps Alignment and Temporal Inconsistencies Fix in Satellite Images",
+    "url": "https://arxiv.org/abs/2007.12470",
+    "location": "p. 1",
+    "note": "Building stock changes and alignment issues complicate map supervision. Here these remain potential sources of disagreement."
+  },
+  {
+    "authors": "Van Etten, Lindenbaum & Bacastow",
+    "year": "2019",
+    "title": "SpaceNet: A Remote Sensing Dataset and Challenge Series",
+    "url": "https://arxiv.org/abs/1807.01232",
+    "location": "v3, p. 5",
+    "note": "SpaceNet uses polygon IoU of at least 0.5. We retain that threshold and replace sequential matching with maximum-cardinality assignment."
+  },
+  {
+    "authors": "Girard, Smirnov, Solomon & Tarabalka",
+    "year": "2021",
+    "title": "Polygonal Building Extraction by Frame Field Learning",
+    "url": "https://openaccess.thecvf.com/content/CVPR2021/papers/Girard_Polygonal_Building_Extraction_by_Frame_Field_Learning_CVPR_2021_paper.pdf",
+    "location": "pp. 1–2, 4",
+    "note": "The edge map can retain internal boundaries between adjoining buildings. The Saxony experiment uses only connected regions and topology-preserving simplification.",
+    "doi": "10.1109/CVPR46437.2021.00583"
+  }
+]
